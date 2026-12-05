@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "provider": "BCP",
+  "providerName": "บางจาก",
+  "source": "https://oil-price.bangchak.co.th/ApiOilPrice2/thai",
+  "sourceKind": "live-provider-api",
+  "asOf": "2026-12-02",
+  "checkedAt": "2026-12-05T09:47:51.594Z",
+  "updateStatus": "live",
+  "note": "ราคาประมาณการอ้างอิงน้ำมันบางจาก; ราคาแต่ละสถานีหรือจังหวัดอาจแตกต่าง โปรดตรวจสอบก่อนเติม",
+  "unit": "THB/L",
+  "prices": {
+    "gasohol95": 38.19,
+    "gasohol91": 37.82,
+    "e20": 29.6,
+    "e85": 31.38,
+    "dieselB7": 39.34
+  }
+}
